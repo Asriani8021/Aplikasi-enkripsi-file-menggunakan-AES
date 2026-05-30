@@ -1,0 +1,14 @@
+Halo, nama saya Asriani. 
+Saya merupakan mahasiswa Program Studi Informatika Fakultas Teknik Universitas Muhammadiyah Makassar.
+
+Dokumen ini digunakan sebagai contoh data untuk pengujian algoritma kriptografi AES (Advanced Encryption Standard).
+ Data yang tersimpan di dalam file ini bersifat rahasia dan hanya dapat diakses oleh pihak yang memiliki hak akses.
+
+Tujuan dari pengujian ini adalah untuk membuktikan bahwa algoritma AES mampu mengamankan informasi dengan cara 
+mengubah data asli (plaintext) menjadi data terenkripsi (ciphertext) yang tidak dapat dibaca tanpa menggunakan password yang benar.
+
+Dengan adanya proses enkripsi, keamanan data dapat ditingkatkan sehingga informasi penting terlindungi dari akses yang tidak sah.
+ Setelah proses dekripsi dilakukan menggunakan password yang sesuai, data dapat dikembalikan ke bentuk aslinya tanpa mengalami perubahan isi.
+
+File ini dibuat sebagai bagian dari tugas UTS Mata Kuliah Kriptografi mengenai 
+implementasi algoritma AES menggunakan bahasa pemrograman Python dan library PyCryptodome.
